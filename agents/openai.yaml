@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read Article So Crazy"
+  short_description: "帮助博士生核对论文内容并导出Excel、Word、PDF文档"
+  default_prompt: "Use $read-article-so-crazy to extract, verify, and export structured literature reading notes from my papers."
